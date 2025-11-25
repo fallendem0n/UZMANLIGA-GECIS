@@ -2,7 +2,7 @@
 
 ---
 
-# 🚀 C++ Uzmanlaşma ve Görüntü İşleme Yol Haritası
+# 🚀 C++ Uzmanlaşma Yol Haritası
 
 ## 🎯 Bölüm I: C++ Temelleri ve İleri Hafıza Yönetimi
 
