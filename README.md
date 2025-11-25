@@ -1,0 +1,2 @@
+# UZMANLIGA-GECIS
+:)
